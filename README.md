@@ -27,5 +27,5 @@ I am a Business Computing student aspiring to become a Data Analyst. This portfo
 I am passionate about transforming raw data into meaningful insights and supporting data-driven business decisions. I am continuously improving my analytical and technical skills through hands-on projects and learning.
 
 ## Contact
-- LinkedIn: [My LinkedIn](YOUR-LINKEDIN-URL)
-- GitHub: [My GitHub](YOUR-GITHUB-URL)
+- LinkedIn: [My LinkedIn](www.linkedin.com/in/wint-kaung-myat-8a0895398)
+- GitHub: [My GitHub](https://github.com/wintkaungmyat-analytics)
