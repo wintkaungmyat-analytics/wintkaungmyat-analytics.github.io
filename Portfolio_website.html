@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wint Kaung Myat | Data Analysis Portfolio</title>
+<meta name="description" content="Wint Kaung Myat, aspiring data analyst and Business Computing student. Excel, SQL, Python and Tableau projects.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef2f7;--card:#fff;--ink:#15233b;--soft:#52617a;--line:#c9d3e1;--blue:#2447d6;--wip:#ffd66b}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#111a2c;--card:#1a2640;--ink:#eef2fb;--soft:#aab7d0;--line:#33425f;--blue:#93a9ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Source Sans 3",sans-serif}
+main{max-width:920px;margin:auto;padding:56px 20px}
+h1,h2{font-family:"Bricolage Grotesque",sans-serif;line-height:1.1;margin:0 0 10px}
+h1{font-size:clamp(2.4rem,8vw,4.5rem);font-weight:800}
+p{margin:0 0 12px;color:var(--soft);max-width:65ch}
+a{color:var(--blue);font-weight:600}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:36px 0 20px}
+button{font:inherit;padding:6px 16px;border:1px solid var(--line);border-radius:99px;background:none;color:var(--ink);cursor:pointer}
+button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+article{display:grid;grid-template-columns:260px 1fr;gap:24px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:18px}
+article[hidden]{display:none}
+.shot{aspect-ratio:4/3;border:1px dashed var(--line);border-radius:6px;display:grid;place-items:center;color:var(--soft);overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover}
+.tag{display:inline-block;padding:1px 10px;border-radius:4px;border:1px solid var(--line);font-size:.85rem;margin-bottom:8px}
+[data-status="progress"] .tag{background:var(--wip);border-color:var(--wip);color:#15233b}
+footer{margin-top:40px}
+@media (max-width:640px){article{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Wint Kaung Myat</h1>
+  <p><strong>Aspiring Data Analyst | Business Computing Student</strong></p>
+  <p>Passionate about data analysis, business insights, and data-driven decision-making. Skilled in Excel, SQL, Python, and Tableau, with hands-on experience in data cleaning, analysis, and visualization. Explore my projects and analytical journey.</p>
+</header>
+
+<nav aria-label="Filter projects">
+  <button data-f="all" aria-pressed="true">All</button>
+  <button data-f="done" aria-pressed="false">Finished</button>
+  <button data-f="progress" aria-pressed="false">In progress</button>
+</nav>
+
+<!-- TO ADD A PROJECT: copy the block below, paste it under this comment
+     (outside the arrows), and edit it.
+     data-status="done" or "progress" (also change the tag text).
+     For a preview picture, replace "Chart or dashboard screenshot" with:
+     <img src="images/my-project.png" alt="What the picture shows"> -->
+
+<!--
+<article data-status="progress">
+  <div class="shot">Chart or dashboard screenshot</div>
+  <div>
+    <span class="tag">In progress</span>
+    <h2>Project name</h2>
+    <p><strong>Question:</strong> What did you want to find out?</p>
+    <p><strong>Data:</strong> Where it came from and how big it is.</p>
+    <p><strong>Tools:</strong> What you used.</p>
+    <p><strong>Finding:</strong> The main result, or what you are working on now.</p>
+    <a href="https://github.com/YOUR-USERNAME/REPO-NAME">View on GitHub</a>
+  </div>
+</article>
+-->
+
+<footer>
+  <a href="https://github.com/YOUR-USERNAME">More on my GitHub</a>
+</footer>
+</main>
+<script>
+const buttons=document.querySelectorAll('nav button');
+buttons.forEach(b=>b.onclick=()=>{
+  buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('article').forEach(a=>a.hidden=b.dataset.f!=='all'&&a.dataset.status!==b.dataset.f);
+});
+</script>
+</body>
+</html>
