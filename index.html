@@ -19,7 +19,7 @@ a{color:var(--blue);font-weight:600}
 nav{display:flex;gap:8px;flex-wrap:wrap;margin:36px 0 20px}
 button{font:inherit;padding:6px 16px;border:1px solid var(--line);border-radius:99px;background:none;color:var(--ink);cursor:pointer}
 button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
-article{display:grid;grid-template-columns:260px 1fr;gap:24px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:18px}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:18px}
 article[hidden]{display:none}
 .shot{aspect-ratio:4/3;border:1px dashed var(--line);border-radius:6px;display:grid;place-items:center;color:var(--soft);overflow:hidden}
 .shot img{width:100%;height:100%;object-fit:cover}
@@ -48,7 +48,7 @@ footer{margin-top:40px}
      data-status="done" or "progress" (also change the tag text).
      For a preview picture, replace "Chart or dashboard screenshot" with:
      <img src="images/my-project.png" alt="What the picture shows"> -->
-<article data-status="done" style="display: block;">
+<article data-status="done">
   <div>
     <span class="tag">Finished</span>
     <h2>Football Performance Dashboard (2014–2020)</h2>
@@ -60,7 +60,7 @@ footer{margin-top:40px}
   </div>
 </article>
 
-  <article data-status="done" style="display: block;">
+  <article data-status="done">
   <div>
     <span class="tag">Finished</span>
     <h2>Superstore Sales Dashboard (2014–2017)</h2>
